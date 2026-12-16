@@ -186,5 +186,5 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: "nginx-${NGINX_VERSION}-${{ matrix.arch }}-centos7-usr_local.tar.gz"
-          path: "nginx-${NGINX_VERSION}-${{ matrix.arch }}-centos7-usr_local.tar.gz"
+          path: "nginx-${env.NGINX_VERSION}-${{ matrix.arch }}-centos7-usr_local.tar.gz"
           retention-days: 3	
