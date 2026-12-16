@@ -30,8 +30,8 @@ jobs:
     env:
       PACKAGE_DIR: nginx-${{ github.event.release.tag_name }}
       OPENSSL_VERSION: "1.1.1w"
-      NGINX_VERSION: ${{ github.event.release.tag_name || inputs.nginx_version }}
-      TAG_NAME: ${{ github.event.release.tag_name || format('v{0}', inputs.nginx_version) }}
+      NGINX_VERSION: ${{ github.event.release.tag_name || github.event.inputs.nginx_version }}
+      TAG_NAME: ${{ github.event.release.tag_name || format('v{0}', github.event.inputs.nginx_version) }}
 
     steps:
       - name: Checkout source
