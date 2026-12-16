@@ -102,7 +102,7 @@ ARCH=x86_64 # x86_64/aarch64
 PLATFORM=openeuler_24_03 #  openeuler_24_03 / openeuler_22_03 /kylin_v10
 PRIFIX=usr_local  # usr_local / opt_software
 
-wget https://github.com/lamess233/multi-platform-nginx-build-workflow/releases/download/${VERSION}/nginx-${VERSION}-${ARCH}-${PLATFORM}-${PRIFIX}.tar.gz
+wget https://github.com/kevin20150315/multi-platform-nginx-build-workflow/releases/download/${VERSION}/nginx-${VERSION}-${ARCH}-${PLATFORM}-${PRIFIX}.tar.gz
 ```
 
 ---
